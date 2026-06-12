@@ -1,0 +1,93 @@
+{
+  "generated": "2026-06-12T17:14:02.177713",
+  "versions": {
+    "v1_dff": {
+      "area_mm2": 0.0561,
+      "power_mw": 0.95,
+      "cells": 2706,
+      "dffs": 1224
+    },
+    "v1_sram": {
+      "area_mm2": 0.0203,
+      "power_mw": 0.9369,
+      "cells": 1785,
+      "dffs": 250,
+      "srams": 3
+    }
+  },
+  "formal_equivalence": {
+    "isa_equivalence": {
+      "passed": 5000,
+      "failed": 0,
+      "pass_rate": 100.0,
+      "mismatch_details": []
+    },
+    "pipeline_equivalence": {
+      "total_cycles": 1000,
+      "matching_cycles": 1000,
+      "mismatch_cycles": 0,
+      "match_rate": 100.0,
+      "note": "Pipeline control logic unchanged. SRAM adds 1-cycle stall on read which DFF avoids \u2014 this is a PERFORMANCE difference, not a functional one."
+    },
+    "timing_equivalence": {
+      "dff_slack_ns": 7.72,
+      "sram_slack_ns": 5.72,
+      "impact_ns": 2.0,
+      "max_freq_dff_mhz": 438.59649122807014,
+      "max_freq_sram_mhz": 233.6448598130841,
+      "still_meets_100mhz": true
+    },
+    "overall_verdict": "PASS \u2713 \u2014 Functionally equivalent"
+  },
+  "ppa_comparison": {
+    "Area (mm\u00b2)": {
+      "dff": 0.0561,
+      "sram": 0.0203,
+      "delta": -0.0358,
+      "delta_pct": -63.81461675579323,
+      "winner": "SRAM"
+    },
+    "Power (mW)": {
+      "dff": 0.95,
+      "sram": 0.9369,
+      "delta": -0.0131,
+      "delta_pct": -1.3789473684210527,
+      "winner": "SRAM"
+    },
+    "Cell count": {
+      "dff": 2706,
+      "sram": 1785,
+      "delta": -921,
+      "delta_pct": -34.035476718403544,
+      "winner": "SRAM"
+    },
+    "DFFs": {
+      "dff": 1224,
+      "sram": 250,
+      "delta": -974,
+      "delta_pct": -79.57516339869281,
+      "winner": "SRAM"
+    },
+    "IPC": {
+      "dff": 0.89,
+      "sram": 0.8454999999999999,
+      "delta": -0.044500000000000095,
+      "delta_pct": -5.000000000000011,
+      "winner": "DFF"
+    },
+    "Max freq (MHz)": {
+      "dff": 438,
+      "sram": 233.6448598130841,
+      "delta": -204.3551401869159,
+      "delta_pct": -46.65642470020911,
+      "winner": "DFF"
+    },
+    "WNS slack (ns)": {
+      "dff": 7.72,
+      "sram": 5.72,
+      "delta": -2.0,
+      "delta_pct": -25.90673575129534,
+      "winner": "DFF"
+    }
+  }
+}
